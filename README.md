@@ -1,11 +1,6 @@
-# Sample Snack app
-
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
-
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
-
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
-
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
-
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+Nguyễn Thị Diễm Quỳnh 
+23810310350
+Bài tập 9.1: Kết hợp Navigation và Context
+<img width="263" height="547" alt="Screenshot 2026-03-20 100109" src="https://github.com/user-attachments/assets/ee5bc7b5-e5bb-4422-b3fd-8ada16c503af" />
+<img width="266" height="557" alt="Screenshot 2026-03-20 100152" src="https://github.com/user-attachments/assets/028625ea-9f66-40e2-b0b3-3546a8848bbf" />
+<img width="263" height="560" alt="Screenshot 2026-03-20 100204" src="https://github.com/user-attachments/assets/fe5b0909-8bda-4d37-a5e7-a4640bd12577" />
